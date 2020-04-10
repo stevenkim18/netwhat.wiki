@@ -11,3 +11,5 @@ https://ko.wikipedia.org/wiki/IP_%EC%A3%BC%EC%86%8C
 
 #### 참고 
 https://juner417.github.io/blog/network-101-ip-subnet/
+
+## Netmask를 가지고 ip의 subnet을 하는 것을 무엇 인가?
