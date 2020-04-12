@@ -18,4 +18,10 @@ https://juner417.github.io/blog/network-101-ip-subnet/
 * 10.0.0.0 ~ 10.255.255.255 (10.0.0.0/8) : 1개의 A 클래스
 * 172.16.0.0 ~ 172.31.255.255 (172.16.0.0/12) : 16개의 B 클래스
 * 192.168.0.0 ~ 192.168.255.255 (192.168.0.0/16) : 256개의 C 클래스   
+#### 참고
 https://www.youtube.com/watch?v=pRWD7oTeuFw
+
+## OSI 계층
+
+#### 참고(설명이 잘 되어 있는 영상)
+https://www.youtube.com/watch?v=aTPy201F0AA
