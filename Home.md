@@ -15,4 +15,7 @@ https://juner417.github.io/blog/network-101-ip-subnet/
 ## Netmask를 가지고 ip의 subnet을 하는 것을 무엇 인가?
 
 ## 공인ip 사설ip
+* 10.0.0.0 ~ 10.255.255.255 (10.0.0.0/8) : 1개의 A 클래스
+* 172.16.0.0 ~ 172.31.255.255 (172.16.0.0/12) : 16개의 B 클래스
+* 192.168.0.0 ~ 192.168.255.255 (192.168.0.0/16) : 256개의 C 클래스
 https://www.youtube.com/watch?v=pRWD7oTeuFw
